@@ -445,7 +445,6 @@
     (ok sale-id)
   )
 )
-
 ;; Withdraw royalty earnings
 (define-public (withdraw-royalty-earnings)
   (let 
