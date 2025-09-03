@@ -469,7 +469,6 @@
     (ok (get pending-balance earnings))
   )
 )
-
 ;; Withdraw platform earnings (owner only)
 (define-public (withdraw-platform-earnings)
   (let 
