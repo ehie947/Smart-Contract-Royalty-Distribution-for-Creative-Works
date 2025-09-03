@@ -494,7 +494,6 @@
     (ok (get pending-balance earnings))
   )
 )
-
 ;; Update work status (creator only)
 (define-public (update-work-status (work-id uint) (is-active bool))
   (let 
