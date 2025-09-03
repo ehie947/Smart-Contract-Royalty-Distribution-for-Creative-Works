@@ -227,7 +227,6 @@
     (ok work-id)
   )
 )
-
 ;; Add royalty recipient to a work
 (define-public (add-royalty-recipient 
   (work-id uint)
