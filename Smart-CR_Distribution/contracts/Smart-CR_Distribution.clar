@@ -526,7 +526,6 @@
     (ok true)
   )
 )
-
 ;; Update recipient earnings
 (define-private (update-recipient-earnings (recipient principal) (amount uint))
   (let 
