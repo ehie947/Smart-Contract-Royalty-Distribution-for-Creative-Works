@@ -272,7 +272,6 @@
     (ok true)
   )
 )
-
 ;; Purchase a creative work (primary sale)
 (define-public (purchase-work (work-id uint) (current-timestamp uint))
   (let 
