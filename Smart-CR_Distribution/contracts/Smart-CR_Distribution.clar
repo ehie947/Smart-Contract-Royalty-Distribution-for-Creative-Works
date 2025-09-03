@@ -512,7 +512,6 @@
 )
 
 ;; Private functions
-
 ;; Distribute royalties to all recipients
 (define-private (distribute-royalties (work-id uint) (total-amount uint))
   (let 
