@@ -589,7 +589,6 @@
     (ok true)
   )
 )
-
 ;; Emergency pause work (owner only)
 (define-public (emergency-pause-work (work-id uint))
   (let 
