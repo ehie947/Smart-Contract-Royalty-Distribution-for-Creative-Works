@@ -353,7 +353,6 @@
     (ok sale-id)
   )
 )
-
 ;; Resell a work (secondary sale with royalties)
 (define-public (resell-work 
   (work-id uint) 
