@@ -545,7 +545,6 @@
     )
   )
 )
-
 ;; Update work statistics
 (define-private (update-work-statistics (work-id uint) (sale-price uint))
   (let 
